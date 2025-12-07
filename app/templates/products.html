@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+
+{% block title %}Products - Vistaar Ventures{% endblock %}
+
+{% block content %}
+<section class="section">
+  <div class="container">
+    <h1>Products</h1>
+    <p class="section-intro">
+      Below is an overview of our main export products. For detailed specifications
+      and pricing, please get in touch with your requirements.
+    </p>
+
+    <div class="grid grid-3">
+      <div class="card">
+        <h2>Turmeric</h2>
+        <p>
+          Turmeric fingers and powder, suitable for food processing, packing and wholesale.
+        </p>
+        <a href="{{ url_for('contact') }}" class="btn btn-primary">Request a Quote</a>
+      </div>
+
+      <div class="card">
+        <h2>Cumin</h2>
+        <p>
+          Whole cumin seeds, cleaned and graded as per export standards.
+        </p>
+        <a href="{{ url_for('contact') }}" class="btn btn-primary">Request a Quote</a>
+      </div>
+
+      <div class="card">
+        <h2>Handicrafts</h2>
+        <p>
+          A curated range of Indian handicrafts for gift shops, home décor and souvenir stores.
+        </p>
+        <a href="{{ url_for('contact') }}" class="btn btn-primary">Request a Quote</a>
+      </div>
+
+      <div class="card">
+        <h2>Leather Wallets</h2>
+        <p>
+          High-quality leather wallets, customizable designs and packaging options.
+        </p>
+        <a href="{{ url_for('contact') }}" class="btn btn-primary">Request a Quote</a>
+      </div>
+
+      <div class="card">
+        <h2>Toys</h2>
+        <p>
+          Assorted toys and lifestyle items suitable for different markets and age groups.
+        </p>
+        <a href="{{ url_for('contact') }}" class="btn btn-primary">Request a Quote</a>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,75 @@
+{% extends "admin/base_admin.html" %}
+
+{% block title %}Dashboard - Vistaar Ventures Admin{% endblock %}
+
+{% block content %}
+<div class="admin-page-header">
+  <div>
+    <h1>Dashboard</h1>
+    <p class="admin-subtitle">
+      Quick overview of enquiries and products. Data here is static for now; we’ll connect it to the database later.
+    </p>
+  </div>
+  <div class="admin-actions">
+    <a href="{{ url_for('admin-products') }}" class="admin-btn primary sm">Manage Products</a>
+    <a href="{{ url_for('admin-enquiries') }}" class="admin-btn sm">View Enquiries</a>
+  </div>
+</div>
+
+<div class="admin-stat-grid">
+  <div class="admin-stat-card">
+    <div class="admin-stat-label">Total Enquiries (Example)</div>
+    <div class="admin-stat-value">12</div>
+  </div>
+  <div class="admin-stat-card">
+    <div class="admin-stat-label">New This Week (Example)</div>
+    <div class="admin-stat-value">3</div>
+  </div>
+  <div class="admin-stat-card">
+    <div class="admin-stat-label">Active Products (Example)</div>
+    <div class="admin-stat-value">5</div>
+  </div>
+</div>
+
+<div class="admin-card" style="margin-top: 1.3rem;">
+  <div style="display:flex; justify-content:space-between; align-items:center;">
+    <h2 style="font-size: 1rem; margin: 0;">Recent Enquiries (Sample Data)</h2>
+    <a href="{{ url_for('admin-enquiries') }}" class="admin-btn sm">View All</a>
+  </div>
+
+  <table class="admin-table">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name / Country</th>
+        <th>Type</th>
+        <th>Status</th>
+        <th>Created</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>#101</td>
+        <td>John Doe · USA</td>
+        <td><span class="admin-badge">Quote</span></td>
+        <td><span class="admin-pill new">New</span></td>
+        <td>2025-01-05</td>
+      </tr>
+      <tr>
+        <td>#100</td>
+        <td>Maria Silva · Brazil</td>
+        <td><span class="admin-badge">Contact</span></td>
+        <td><span class="admin-pill progress">In progress</span></td>
+        <td>2025-01-03</td>
+      </tr>
+      <tr>
+        <td>#099</td>
+        <td>Ahmed Khan · UAE</td>
+        <td><span class="admin-badge">Quote</span></td>
+        <td><span class="admin-pill closed">Closed</span></td>
+        <td>2025-01-01</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+{% endblock %}

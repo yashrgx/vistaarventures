@@ -1,0 +1,74 @@
+{% extends "base.html" %}
+
+{% block title %}Contact Us - Vistaar Ventures{% endblock %}
+
+{% block content %}
+<section class="section">
+  <div class="container contact-layout">
+    <div class="contact-form">
+      <h1>Contact Us</h1>
+      <p>
+        Share your requirements and we will get back to you with details
+        and a quotation where applicable.
+      </p>
+
+      <!--
+        For now the form uses GET (no method set) so it will not cause
+        backend errors. We will switch to POST + add handling later.
+      -->
+      <form>
+        <label>
+          Name
+          <input type="text" name="name" required>
+        </label>
+
+        <label>
+          Country
+          <input type="text" name="country" required>
+        </label>
+
+        <label>
+          Phone
+          <input type="tel" name="phone" required>
+        </label>
+
+        <label>
+          Email
+          <input type="email" name="email" required>
+        </label>
+
+        <label>
+          Interested Products
+          <input type="text" name="products" placeholder="Turmeric, cumin, handicrafts, etc.">
+        </label>
+
+        <label>
+          Message / Requirements
+          <textarea name="message" rows="4"
+                    placeholder="Please share product details, quantity and destination."></textarea>
+        </label>
+
+        <button type="submit" class="btn btn-primary">Submit</button>
+      </form>
+    </div>
+
+    <div class="contact-details">
+      <h2>Business Details</h2>
+      <p><strong>Vistaar Ventures</strong></p>
+      <p>
+        Address line here<br>
+        City, State, Country
+      </p>
+      <p>Phone: +91-9850829370</p>
+      <p>Email: contact@vistaarventures.com</p>
+      <p>
+        <a href="https://www.google.com/maps/place/YOUR+ADDRESS+HERE"
+           target="_blank"
+           rel="noopener noreferrer">
+          📍 View on Google Maps
+        </a>
+      </p>
+    </div>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,77 @@
+{% extends "admin/base_admin.html" %}
+
+{% block title %}Enquiries - Vistaar Ventures Admin{% endblock %}
+
+{% block content %}
+<div class="admin-page-header">
+  <div>
+    <h1>Enquiries</h1>
+    <p class="admin-subtitle">
+      View and manage enquiries received from the website. This table currently uses static example data.
+    </p>
+  </div>
+  <div class="admin-actions">
+    <button type="button" class="admin-btn sm">Refresh (Placeholder)</button>
+  </div>
+</div>
+
+<div class="admin-card">
+  <h2 style="font-size: 1rem; margin-top: 0; margin-bottom: 0.6rem;">Recent Enquiries (Sample)</h2>
+
+  <table class="admin-table">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name / Country</th>
+        <th>Email</th>
+        <th>Type</th>
+        <th>Status</th>
+        <th>Created</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>#101</td>
+        <td>John Doe · USA</td>
+        <td>john@example.com</td>
+        <td><span class="admin-badge">Quote</span></td>
+        <td><span class="admin-pill new">New</span></td>
+        <td>2025-01-05</td>
+        <td>
+          <div class="admin-actions">
+            <button type="button" class="admin-btn sm">Mark In Progress</button>
+            <button type="button" class="admin-btn sm">Close</button>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td>#100</td>
+        <td>Maria Silva · Brazil</td>
+        <td>maria@example.com</td>
+        <td><span class="admin-badge">Contact</span></td>
+        <td><span class="admin-pill progress">In progress</span></td>
+        <td>2025-01-03</td>
+        <td>
+          <div class="admin-actions">
+            <button type="button" class="admin-btn sm">Close</button>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td>#099</td>
+        <td>Ahmed Khan · UAE</td>
+        <td>ahmed@example.com</td>
+        <td><span class="admin-badge">Quote</span></td>
+        <td><span class="admin-pill closed">Closed</span></td>
+        <td>2025-01-01</td>
+        <td>
+          <div class="admin-actions">
+            <button type="button" class="admin-btn sm">Reopen</button>
+          </div>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+{% endblock %}

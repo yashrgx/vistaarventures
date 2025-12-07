@@ -1,0 +1,194 @@
+{% extends "base.html" %}
+
+{% block title %}Home - Vistaar Ventures{% endblock %}
+
+{% block content %}
+<section class="hero">
+    <div class="container">
+      <div class="hero-text">
+        <!-- RIGHT-ALIGNED IMAGE + NAME -->
+        <div
+            style="
+                float: right;
+                text-align: right;
+                margin-left: 1.5rem;
+                margin-bottom: 0.5rem;
+                margin-top: -0.5rem;
+            "
+        >
+          <img
+            src="{{ url_for('static', path='img/founder.jpg') }}"
+            alt="Rajit Ghalsasi, Founder of Vistaar Ventures"
+            style="
+              display: block;
+              width: 190px;
+              height: 190px;
+              object-fit: cover;
+              border-radius: 0.75rem;
+              margin-bottom: 0.35rem;
+            "
+          >
+          <div style="font-size: 0.9rem; color: #e5e7eb;">
+            <strong>Rajit Ghalsasi</strong><br>
+            <span style="font-weight: 400; opacity: 0.9;">
+              Founder, Vistaar Ventures
+            </span>
+          </div>
+        </div>
+  
+        <!-- LEFT SIDE TEXT -->
+        <h1>Reliable Export–Import Solutions from India</h1>
+        <p>
+          Vistaar Ventures connects global buyers with quality Indian products –
+          from premium spices like turmeric and cumin to handicrafts, leather wallets, and toys.
+        </p>
+        <p class="hero-tagline">
+          Committed. Consistent. Connected.
+        </p>
+        <div class="hero-actions">
+          <a href="{{ url_for('contact') }}" class="btn btn-primary">Request a Quote</a>
+          <a href="{{ url_for('products') }}" class="btn btn-secondary">View Products</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<section class="section">
+  <div class="container">
+    <h2>Industries We Serve</h2>
+    <div class="grid grid-3">
+      <div class="card card-image-bg industry-food">
+        <h3>Food &amp; Spices</h3>
+        <p>
+          High-quality Indian spices such as turmeric and cumin, supplied in bulk
+          for food manufacturers, traders and distributors.
+        </p>
+      </div>
+      <div class="card card-image-bg industry-handicrafts">
+        <h3>Handicrafts &amp; Gifts</h3>
+        <p>
+          Traditional Indian handicrafts suitable for gifting, souvenir shops
+          and home décor retailers.
+        </p>
+      </div>
+      <div class="card card-image-bg industry-leather">
+        <h3>Leather &amp; Lifestyle</h3>
+        <p>
+          Leather wallets, toys and lifestyle products curated for international markets.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <h2>Main Products</h2>
+    <p class="section-intro">
+      These are some of our key export products. The carousel cycles automatically,
+      and you can also move using the left and right arrows.
+    </p>
+
+    <div class="carousel" data-carousel>
+      <div class="carousel-track" data-carousel-track>
+        <div class="carousel-slide is-active">
+          <div class="carousel-grid">
+            <div class="card carousel-card card-image-bg product-turmeric">
+              <h3>Turmeric</h3>
+              <p>
+                Turmeric fingers and powder packed as per buyer specifications,
+                suitable for food processing, packing and wholesale.
+              </p>
+            </div>
+            <div class="card carousel-card card-image-bg product-cumin">
+              <h3>Cumin</h3>
+              <p>
+                Whole cumin seeds sourced from Indian farms with consistent quality
+                and grading for export.
+              </p>
+            </div>
+            <div class="card carousel-card card-image-bg product-handicrafts">
+              <h3>Handicrafts</h3>
+              <p>
+                A curated range of handmade Indian handicrafts suitable for gifting,
+                home décor and souvenir shops.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-slide">
+          <div class="carousel-grid">
+            <div class="card carousel-card card-image-bg product-leather">
+              <h3>Leather Wallets</h3>
+              <p>
+                Durable leather wallets available in multiple designs and finishes,
+                customizable as per market requirements.
+              </p>
+            </div>
+            <div class="card carousel-card card-image-bg product-toys">
+              <h3>Toys</h3>
+              <p>
+                Assorted toys and lifestyle products, with flexibility in sourcing
+                as per buyer specifications.
+              </p>
+            </div>
+            <div class="card carousel-card card-image-bg product-custom">
+              <h3>Custom Sourced Products</h3>
+              <p>
+                Beyond these categories, we can help source additional Indian products
+                based on your specific buying requirements.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button class="carousel-arrow carousel-arrow-left" type="button" data-carousel-prev>
+        ‹
+      </button>
+      <button class="carousel-arrow carousel-arrow-right" type="button" data-carousel-next>
+        ›
+      </button>
+
+      <div class="carousel-dots" data-carousel-dots></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <h2>Frequently Asked Questions</h2>
+    <div class="faq-list">
+      <div class="faq-item">
+        <h3>Which countries do you export to?</h3>
+        <p>
+          We export from India to multiple regions. Share your country and product
+          requirements and we will confirm feasibility and shipping options.
+        </p>
+      </div>
+      <div class="faq-item">
+        <h3>What is the minimum order quantity?</h3>
+        <p>
+          Minimum order quantity depends on the product category.
+          For spices and bulk products we generally work with larger consignment sizes.
+        </p>
+      </div>
+      <div class="faq-item">
+        <h3>Do you handle documentation and logistics?</h3>
+        <p>
+          Yes, we support export documentation and coordinate with logistics partners
+          as per the agreed Incoterms and requirements.
+        </p>
+      </div>
+      <div class="faq-item">
+        <h3>How can I request a quotation?</h3>
+        <p>
+          You can use the contact form on the website or click on “Request a Quote”
+          and share details like product, quantity and destination port.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

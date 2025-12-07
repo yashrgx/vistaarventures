@@ -1,0 +1,100 @@
+{% extends "admin/base_admin.html" %}
+
+{% block title %}Products - Vistaar Ventures Admin{% endblock %}
+
+{% block content %}
+<div class="admin-page-header">
+  <div>
+    <h1>Products</h1>
+    <p class="admin-subtitle">
+      Manage the list of products shown on the website. This page is using static sample data for now.
+    </p>
+  </div>
+  <div class="admin-actions">
+    <button type="button" class="admin-btn primary sm">+ Add Product (Placeholder)</button>
+  </div>
+</div>
+
+<div class="admin-card">
+  <h2 style="font-size: 1rem; margin-top: 0; margin-bottom: 0.6rem;">Current Products (Sample)</h2>
+  <table class="admin-table">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Category</th>
+        <th>Featured</th>
+        <th>Active</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>1</td>
+        <td>Turmeric</td>
+        <td>Spices</td>
+        <td>Yes</td>
+        <td>Yes</td>
+        <td>
+          <div class="admin-actions">
+            <button type="button" class="admin-btn sm">Edit</button>
+            <button type="button" class="admin-btn sm">Disable</button>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Cumin</td>
+        <td>Spices</td>
+        <td>Yes</td>
+        <td>Yes</td>
+        <td>
+          <div class="admin-actions">
+            <button type="button" class="admin-btn sm">Edit</button>
+            <button type="button" class="admin-btn sm">Disable</button>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Handicrafts</td>
+        <td>Handicrafts</td>
+        <td>No</td>
+        <td>Yes</td>
+        <td>
+          <div class="admin-actions">
+            <button type="button" class="admin-btn sm">Edit</button>
+            <button type="button" class="admin-btn sm">Disable</button>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Leather Wallets</td>
+        <td>Leather &amp; Lifestyle</td>
+        <td>No</td>
+        <td>Yes</td>
+        <td>
+          <div class="admin-actions">
+            <button type="button" class="admin-btn sm">Edit</button>
+            <button type="button" class="admin-btn sm">Disable</button>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>Toys</td>
+        <td>Lifestyle</td>
+        <td>No</td>
+        <td>Yes</td>
+        <td>
+          <div class="admin-actions">
+            <button type="button" class="admin-btn sm">Edit</button>
+            <button type="button" class="admin-btn sm">Disable</button>
+          </div>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+{% endblock %}
