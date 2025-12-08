@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block title %}Toys - Vistaar Ventures{% endblock %}
+
+{% block content %}
+<section class="section">
+  <div class="container product-detail">
+    <div class="product-hero-card product-toys">
+      <div class="product-hero-overlay">
+        <p class="pill">Lifestyle · Assorted</p>
+        <h1>Toys & Lifestyle</h1>
+        <p>
+          Curated toys and lifestyle products with sourcing flexibility across Indian suppliers.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary"
+             href="{{ url_for('contact') }}?product=Toys">Request Toys Quote</a>
+          <a class="btn btn-secondary" href="{{ url_for('products') }}">Back to Products</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-2 product-spec-grid">
+      <div class="card">
+        <h2>Range Highlights</h2>
+        <ul class="spec-list">
+          <li>Educational toys, plush, puzzles, wooden toys</li>
+          <li>Custom labeling and safety compliance support</li>
+          <li>Pilot lots for market testing</li>
+          <li>Multiple supplier network for flexibility</li>
+          <li>Export-ready packing and documentation</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Ideal For</h2>
+        <p>
+          Importers, distributors and e-commerce sellers wanting variety with responsive sourcing.
+        </p>
+        <p>
+          Tell us your age group, themes, and compliance needs—we will shortlist options.
+        </p>
+        <a class="btn btn-ghost" href="{{ url_for('contact') }}?product=Toys">Plan a range →</a>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

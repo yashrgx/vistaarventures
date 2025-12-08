@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block title %}Custom Sourcing - Vistaar Ventures{% endblock %}
+
+{% block content %}
+<section class="section">
+  <div class="container product-detail">
+    <div class="product-hero-card product-custom">
+      <div class="product-hero-overlay">
+        <p class="pill">Sourcing · Flexible</p>
+        <h1>Custom Sourcing</h1>
+        <p>
+          Looking for something beyond our core catalog? We will source the right Indian suppliers and manage the export process.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary"
+             href="{{ url_for('contact') }}?product=Custom%20Sourcing">Share Your Requirement</a>
+          <a class="btn btn-secondary" href="{{ url_for('products') }}">Back to Products</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-2 product-spec-grid">
+      <div class="card">
+        <h2>How It Works</h2>
+        <ul class="spec-list">
+          <li>Requirement intake (specs, target price, timeline)</li>
+          <li>Supplier shortlist with sample photos/quotes</li>
+          <li>Quality checks, compliance and documentation</li>
+          <li>Export packing and logistics coordination</li>
+          <li>Transparent communication at each milestone</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Ideal For</h2>
+        <p>
+          Buyers testing new categories or needing a trusted partner to manage sourcing without expanding internal teams.
+        </p>
+        <p>
+          Share your product brief and destination—we will respond with feasibility and next steps.
+        </p>
+        <a class="btn btn-ghost" href="{{ url_for('contact') }}?product=Custom%20Sourcing">Start sourcing →</a>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

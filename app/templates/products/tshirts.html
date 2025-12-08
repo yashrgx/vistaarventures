@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block title %}T-Shirts & Clothing - Vistaar Ventures{% endblock %}
+
+{% block content %}
+<section class="section">
+  <div class="container product-detail">
+    <div class="product-hero-card product-tshirts">
+      <div class="product-hero-overlay">
+        <p class="pill">Apparel · Customizable</p>
+        <h1>T-Shirts &amp; Clothing</h1>
+        <p>
+          Export-ready cotton tees and apparel with printing, labeling, and packaging tailored to your brand.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary"
+             href="{{ url_for('contact') }}?product=T-Shirts%20%26%20Clothing">Request Apparel Quote</a>
+          <a class="btn btn-secondary" href="{{ url_for('products') }}">Back to Products</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-2 product-spec-grid">
+      <div class="card">
+        <h2>Specifications</h2>
+        <ul class="spec-list">
+          <li>Fabrics: 100% cotton, cotton blends, performance fabrics</li>
+          <li>Styles: Crew/polo/hoodies; men’s, women’s, unisex fits</li>
+          <li>Branding: Screen print, DTG, embroidery, custom labels</li>
+          <li>Packaging: Individual polybags, tags, size stickers, barcodes</li>
+          <li>QC: Stitch strength, colorfastness, shrinkage checks</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Ideal For</h2>
+        <p>
+          Apparel brands, merch drops, corporate programs, and distributors needing consistent quality with branding flexibility.
+        </p>
+        <p>
+          Share fabric GSM, size curve, and print requirements—we will propose options and lead times.
+        </p>
+        <a class="btn btn-ghost" href="{{ url_for('contact') }}?product=T-Shirts%20%26%20Clothing">Plan a drop →</a>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

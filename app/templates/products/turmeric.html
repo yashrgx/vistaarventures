@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block title %}Turmeric - Vistaar Ventures{% endblock %}
+
+{% block content %}
+<section class="section">
+  <div class="container product-detail">
+    <div class="product-hero-card product-turmeric">
+      <div class="product-hero-overlay">
+        <p class="pill">Spices · Export Grade</p>
+        <h1>Turmeric</h1>
+        <p>
+          Fingers and powder sourced from trusted Indian farms, cleaned and packed to your specification.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary"
+             href="{{ url_for('contact') }}?product=Turmeric">Request Turmeric Quote</a>
+          <a class="btn btn-secondary" href="{{ url_for('products') }}">Back to Products</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-2 product-spec-grid">
+      <div class="card">
+        <h2>Specifications</h2>
+        <ul class="spec-list">
+          <li>Grades: Erode/Salem/Bulk export grade</li>
+          <li>Formats: Whole fingers, polished fingers, powder</li>
+          <li>Packaging: Jute bags, PP bags, custom retail packs</li>
+          <li>Moisture and curcumin levels as per buyer spec</li>
+          <li>Lab testing and phytosanitary docs on request</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Ideal For</h2>
+        <p>
+          Food manufacturers, spice blenders, wholesalers and importers needing reliable volumes and consistent color.
+        </p>
+        <p>
+          Share destination port, required spec, and monthly volume—we will tailor options and pricing.
+        </p>
+        <a class="btn btn-ghost" href="{{ url_for('contact') }}?product=Turmeric">Talk to us →</a>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

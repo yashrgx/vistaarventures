@@ -5,19 +5,28 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
 
 from app.routers import public, admin, forms
+from app.database import init_db
 
 
 app = FastAPI(title="Vistaar Ventures")
 
+# Allow all origins but keep credentials disabled to avoid invalid CORS combos
+CORS_ALLOW_ORIGINS = ["*"]
+CORS_ALLOW_CREDENTIALS = False
 
-# Basic CORS setup (safe default; adjust origins later if needed)
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],
-    allow_credentials=True,
+    allow_origins=CORS_ALLOW_ORIGINS,
+    allow_credentials=CORS_ALLOW_CREDENTIALS,
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+
+@app.on_event("startup")
+def _startup() -> None:
+    """Ensure database tables exist before serving traffic."""
+    init_db()
 
 
 # Serve static files (CSS, JS, images)

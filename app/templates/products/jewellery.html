@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block title %}Artificial Jewellery - Vistaar Ventures{% endblock %}
+
+{% block content %}
+<section class="section">
+  <div class="container product-detail">
+    <div class="product-hero-card product-jewellery">
+      <div class="product-hero-overlay">
+        <p class="pill">Accessories · Trend Driven</p>
+        <h1>Artificial Jewellery</h1>
+        <p>
+          Fashion-forward jewellery collections with flexible MOQs, multiple platings, and private-label options.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary"
+             href="{{ url_for('contact') }}?product=Artificial%20Jewellery">Request Jewellery Quote</a>
+          <a class="btn btn-secondary" href="{{ url_for('products') }}">Back to Products</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-2 product-spec-grid">
+      <div class="card">
+        <h2>Specifications</h2>
+        <ul class="spec-list">
+          <li>Categories: Necklaces, earrings, bracelets, rings, sets</li>
+          <li>Finishes: Gold/rose gold/silver plating, matte or glossy</li>
+          <li>Materials: Brass, alloy, stones, beads; nickel/lead-safe on request</li>
+          <li>Branding: Cards, boxes, barcodes, hangtags, custom inserts</li>
+          <li>Compliance: Plating and safety specs as per destination requirements</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Ideal For</h2>
+        <p>
+          Retailers, e-commerce brands, and wholesalers looking for quick-turn trends and cohesive capsule collections.
+        </p>
+        <p>
+          Share styles, plating preferences, and target price—we will curate a lookbook and samples.
+        </p>
+        <a class="btn btn-ghost" href="{{ url_for('contact') }}?product=Artificial%20Jewellery">Curate a collection →</a>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

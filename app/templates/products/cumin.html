@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block title %}Cumin - Vistaar Ventures{% endblock %}
+
+{% block content %}
+<section class="section">
+  <div class="container product-detail">
+    <div class="product-hero-card product-cumin">
+      <div class="product-hero-overlay">
+        <p class="pill">Spices · Export Grade</p>
+        <h1>Cumin</h1>
+        <p>
+          Cleaned, graded cumin seeds packed for wholesale and processing applications.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary"
+             href="{{ url_for('contact') }}?product=Cumin">Request Cumin Quote</a>
+          <a class="btn btn-secondary" href="{{ url_for('products') }}">Back to Products</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-2 product-spec-grid">
+      <div class="card">
+        <h2>Specifications</h2>
+        <ul class="spec-list">
+          <li>Grades: Singapore/Europe quality</li>
+          <li>Purity: Up to 99.9% machine cleaned</li>
+          <li>Packaging: 25kg / 50kg PP bags, custom labeling</li>
+          <li>Microbiological and pesticide parameters on request</li>
+          <li>FCL and LCL shipping support</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Ideal For</h2>
+        <p>
+          Spice importers, seasoning producers, and food brands seeking dependable, repeatable lots.
+        </p>
+        <p>
+          Tell us your desired purity, packing and delivery timeline—we will revert with options.
+        </p>
+        <a class="btn btn-ghost" href="{{ url_for('contact') }}?product=Cumin">Talk to us →</a>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

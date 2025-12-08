@@ -46,23 +46,78 @@
   <!-- Footer -->
   <footer class="site-footer">
     <div class="container footer-container">
-      <div class="footer-info">
-        <p><strong>Vistaar Ventures</strong></p>
-        <p>Address line here · City, State, Country</p>
-        <p>Phone: +91-XXXXXXXXXX · Email: info@vistaarventures.com</p>
-        <p>© 2025 Vistaar Ventures. All rights reserved.</p>
+      <div class="footer-brand-block">
+        <p class="footer-title">Vistaar Ventures</p>
+        <p class="footer-tagline">Export–Import partner for spices, crafts, leather goods, apparel and more.</p>
+        <div class="footer-badges">
+          <span class="footer-badge">Export · India</span>
+          <span class="footer-badge">On-time logistics</span>
+          <span class="footer-badge">Custom sourcing</span>
+        </div>
+        <div class="footer-links">
+          <a href="{{ url_for('home') }}">Home</a>
+          <a href="{{ url_for('products') }}">Products</a>
+          <a href="{{ url_for('contact') }}">Contact</a>
+          <a href="{{ url_for('about') }}">About</a>
+        </div>
+        <p class="footer-meta">
+          Phone: <a href="tel:+919850829370">+91-9850829370</a> ·
+          Email: <a href="mailto:contact@vistaarventures.com">contact@vistaarventures.com</a>
+        </p>
+        <p class="footer-meta">© 2025 Vistaar Ventures. All rights reserved.</p>
       </div>
+
       <div class="footer-map">
-        <a
-          href="https://www.google.com/maps/place/YOUR+ADDRESS+HERE"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          📍 View on Google Maps
-        </a>
+        <div class="map-embed">
+          <iframe
+            title="Vistaar Ventures location"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31274.682477794546!2d73.815!3d18.520!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sVistaar%20Ventures!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+            class="map-iframe"
+            allowfullscreen
+          ></iframe>
+          <a
+            class="map-link"
+            href="https://maps.app.goo.gl/3Dmdf2LbYxwamJAb9"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Open in Google Maps →
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-cta">
+        <div class="footer-cta-card">
+          <p class="footer-cta-title">Need a quote?</p>
+          <p class="footer-cta-text">Tell us your product, volume, and destination port. We respond within 24 hours.</p>
+          <div class="footer-cta-actions">
+            <a class="btn btn-primary" href="{{ url_for('contact') }}">Request a Quote</a>
+            <a class="btn btn-ghost" href="{{ url_for('products') }}">View Products</a>
+          </div>
+          <div class="footer-hotline">
+            <span class="pulse-dot"></span>
+            <div>
+              <div class="hotline-label">Call by clicking below!</div>
+              <a href="tel:+919850829370">+91-9850829370</a>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </footer>
+
+  <!-- Floating WhatsApp chat button -->
+  <a
+    href="https://wa.me/919850829370?text=Hi%20there!%20I%20visited%20your%20website."
+    class="whatsapp-fab"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with us on WhatsApp"
+  >
+    <span class="whatsapp-label">WhatsApp Us!</span>
+  </a>
 
   <!-- Main JS -->
   <script src="{{ url_for('static', path='js/main.js') }}"></script>

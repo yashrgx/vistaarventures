@@ -12,11 +12,13 @@
         and a quotation where applicable.
       </p>
 
-      <!--
-        For now the form uses GET (no method set) so it will not cause
-        backend errors. We will switch to POST + add handling later.
-      -->
-      <form>
+      {% if submitted %}
+        <div class="alert alert-success">
+          ✅ Enquiry received! We will respond shortly.
+        </div>
+      {% endif %}
+
+      <form method="post" action="{{ url_for('submit-contact') }}">
         <label>
           Name
           <input type="text" name="name" required>
@@ -39,13 +41,26 @@
 
         <label>
           Interested Products
-          <input type="text" name="products" placeholder="Turmeric, cumin, handicrafts, etc.">
+          <input
+            type="text"
+            name="interested_products"
+            placeholder="Turmeric, cumin, handicrafts, etc."
+            value="{{ product_hint }}"
+          >
         </label>
 
         <label>
           Message / Requirements
           <textarea name="message" rows="4"
                     placeholder="Please share product details, quantity and destination."></textarea>
+        </label>
+
+        <label>
+          Enquiry Type
+          <select name="enquiry_type">
+            <option value="quote">Quote Request</option>
+            <option value="contact">General Question</option>
+          </select>
         </label>
 
         <button type="submit" class="btn btn-primary">Submit</button>
@@ -59,8 +74,8 @@
         Address line here<br>
         City, State, Country
       </p>
-      <p>Phone: +91-9850829370</p>
-      <p>Email: contact@vistaarventures.com</p>
+      <p>Phone: <a href="tel:+919850829370">+91-9850829370</a></p>
+      <p>Email: <a href="mailto:contact@vistaarventures.com">contact@vistaarventures.com</a></p>
       <p>
         <a href="https://www.google.com/maps/place/YOUR+ADDRESS+HERE"
            target="_blank"

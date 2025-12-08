@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block title %}Leather Wallets - Vistaar Ventures{% endblock %}
+
+{% block content %}
+<section class="section">
+  <div class="container product-detail">
+    <div class="product-hero-card product-leather">
+      <div class="product-hero-overlay">
+        <p class="pill">Leather · Lifestyle</p>
+        <h1>Leather Wallets</h1>
+        <p>
+          Durable leather wallets crafted for export markets with customizable finishes and packaging.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary"
+             href="{{ url_for('contact') }}?product=Leather%20Wallets">Request Wallet Quote</a>
+          <a class="btn btn-secondary" href="{{ url_for('products') }}">Back to Products</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-2 product-spec-grid">
+      <div class="card">
+        <h2>Specifications</h2>
+        <ul class="spec-list">
+          <li>Materials: Genuine leather, vegan leather options</li>
+          <li>Styles: Bifold, trifold, card holders, zipped</li>
+          <li>Branding: Embossing, metal logos, custom packaging</li>
+          <li>QC: Stitch strength, edge finishing, hardware checks</li>
+          <li>MOQ: Flexible pilots for new designs</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Ideal For</h2>
+        <p>
+          Retail brands, corporate gifting suppliers, and distributors needing consistent finish quality.
+        </p>
+        <p>
+          Share design references, lining preference, and target price—we will match samples and timelines.
+        </p>
+        <a class="btn btn-ghost" href="{{ url_for('contact') }}?product=Leather%20Wallets">Talk to us →</a>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}

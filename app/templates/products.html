@@ -5,52 +5,76 @@
 {% block content %}
 <section class="section">
   <div class="container">
-    <h1>Products</h1>
+    <h1 class="section-title">Products</h1>
     <p class="section-intro">
       Below is an overview of our main export products. For detailed specifications
       and pricing, please get in touch with your requirements.
     </p>
 
     <div class="grid grid-3">
-      <div class="card">
+      <a class="card card-link" href="{{ url_for('product-detail', slug='turmeric') }}">
         <h2>Turmeric</h2>
         <p>
           Turmeric fingers and powder, suitable for food processing, packing and wholesale.
         </p>
-        <a href="{{ url_for('contact') }}" class="btn btn-primary">Request a Quote</a>
-      </div>
+        <span class="card-link-text">See turmeric specs →</span>
+      </a>
 
-      <div class="card">
+      <a class="card card-link" href="{{ url_for('product-detail', slug='cumin') }}">
         <h2>Cumin</h2>
         <p>
           Whole cumin seeds, cleaned and graded as per export standards.
         </p>
-        <a href="{{ url_for('contact') }}" class="btn btn-primary">Request a Quote</a>
-      </div>
+        <span class="card-link-text">See cumin specs →</span>
+      </a>
 
-      <div class="card">
+      <a class="card card-link" href="{{ url_for('product-detail', slug='handicrafts') }}">
         <h2>Handicrafts</h2>
         <p>
           A curated range of Indian handicrafts for gift shops, home décor and souvenir stores.
         </p>
-        <a href="{{ url_for('contact') }}" class="btn btn-primary">Request a Quote</a>
-      </div>
+        <span class="card-link-text">View handicrafts lineup →</span>
+      </a>
 
-      <div class="card">
+      <a class="card card-link" href="{{ url_for('product-detail', slug='leather-wallets') }}">
         <h2>Leather Wallets</h2>
         <p>
           High-quality leather wallets, customizable designs and packaging options.
         </p>
-        <a href="{{ url_for('contact') }}" class="btn btn-primary">Request a Quote</a>
-      </div>
+        <span class="card-link-text">View wallet options →</span>
+      </a>
 
-      <div class="card">
+      <a class="card card-link" href="{{ url_for('product-detail', slug='toys') }}">
         <h2>Toys</h2>
         <p>
           Assorted toys and lifestyle items suitable for different markets and age groups.
         </p>
-        <a href="{{ url_for('contact') }}" class="btn btn-primary">Request a Quote</a>
-      </div>
+        <span class="card-link-text">Browse toy assortment →</span>
+      </a>
+
+      <a class="card card-link" href="{{ url_for('product-detail', slug='custom-sourcing') }}">
+        <h2>Custom Sourcing</h2>
+        <p>
+          Tell us what you need—we will source Indian products tailored to your market.
+        </p>
+        <span class="card-link-text">See sourcing process →</span>
+      </a>
+
+      <a class="card card-link" href="{{ url_for('product-detail', slug='tshirts-clothes') }}">
+        <h2>T-Shirts &amp; Clothing</h2>
+        <p>
+          Cotton tees, polos, and apparel with custom prints, labels, and packaging.
+        </p>
+        <span class="card-link-text">View apparel options →</span>
+      </a>
+
+      <a class="card card-link" href="{{ url_for('product-detail', slug='artificial-jewellery') }}">
+        <h2>Artificial Jewellery</h2>
+        <p>
+          Trend-led collections with flexible MOQs, plating options, and private labeling.
+        </p>
+        <span class="card-link-text">See jewellery lineup →</span>
+      </a>
     </div>
   </div>
 </section>

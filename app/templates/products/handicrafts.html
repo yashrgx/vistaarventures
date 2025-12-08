@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+
+{% block title %}Handicrafts - Vistaar Ventures{% endblock %}
+
+{% block content %}
+<section class="section">
+  <div class="container product-detail">
+    <div class="product-hero-card product-handicrafts">
+      <div class="product-hero-overlay">
+        <p class="pill">Handmade · Curated Range</p>
+        <h1>Handicrafts</h1>
+        <p>
+          Giftable Indian handicrafts curated for souvenir shops, lifestyle retailers, and decor brands.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary"
+             href="{{ url_for('contact') }}?product=Handicrafts">Request Handicrafts Quote</a>
+          <a class="btn btn-secondary" href="{{ url_for('products') }}">Back to Products</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid grid-2 product-spec-grid">
+      <div class="card">
+        <h2>Range Highlights</h2>
+        <ul class="spec-list">
+          <li>Hand-carved wooden decor and gift items</li>
+          <li>Brass, terracotta, and fabric-based crafts</li>
+          <li>Custom curation by budget, theme, and market</li>
+          <li>Secure export packaging for fragile items</li>
+          <li>Small pilot lots for new collections</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Ideal For</h2>
+        <p>
+          Boutiques, museum shops, corporate gifting programs, and online marketplaces needing authentic Indian craft stories.
+        </p>
+        <p>
+          Share your themes, price points, and target audience—we will build a focused catalog.
+        </p>
+        <a class="btn btn-ghost" href="{{ url_for('contact') }}?product=Handicrafts">Curate with us →</a>
+      </div>
+    </div>
+  </div>
+</section>
+{% endblock %}
